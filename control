@@ -1,0 +1,9 @@
+Package: com.hamit.dls19
+Name: Dls19
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: DLS 19 Force FPS et Scanner
+Maintainer: Hamit
+Author: Hamit
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
